@@ -1,0 +1,104 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Tiler</title>
+</head>
+<body>
+    <div id="app">
+        <aside class="settings">
+            <h2>Image Tiler</h1>
+
+            <button id="choose-image">Choose image...</button>
+            <input id="file-input" type="file" accept="image/*" hidden>
+
+            <div class="unit-selector">
+                <label><input type="radio" name="unit" value="mm" checked> mm</label>
+                <label><input type="radio" name="unit" value="px"> px</label>
+            </div>
+
+<div class="settings-scroll">
+            <label>Copies
+                <input id="copies" type="number" value="1" min="1">
+            </label>
+
+            <label>Target height
+                <input id="target-height" type="number" value="50" min="1">
+            </label>
+
+            <label>Spacing between mirrored images
+                <input id="spacing" type="number" value="20" min="0">
+            </label>
+
+            <label>Separator width
+                <input id="separator-width" type="number" value="20" min="0">
+            </label>
+
+            <label>Separator height
+                <input id="separator-height" type="number" value="20" min="0">
+            </label>
+
+            <label>Border
+                <input id="border" type="number" value="6" min="0">
+            </label>
+
+            <label>Margin
+                <input id="margin" type="number" value="10" min="0">
+            </label>
+
+            <label>Print format
+                <select id="format">
+                    <option value="A0">DIN A0</option>
+                    <option value="A1">DIN A1</option>
+                    <option value="A2">DIN A2</option>
+                    <option value="A3">DIN A3</option>
+                    <option value="A4" selected>DIN A4</option>
+                    <option value="A5">DIN A5</option>
+                    <option value="A6">DIN A6</option>
+                </select>
+            </label>
+
+            <label class="checkbox">
+                <input id="do-outline" type="checkbox">
+                Add outline
+            </label>
+
+            <div id="outline-settings" hidden>
+                <label>Merge radius (px)
+                    <input id="merge-radius" type="number" value="5" min="0">
+                </label>
+
+                <label>Expansion radius (px)
+                    <input id="expansion-radius" type="number" value="5" min="0">
+                </label>
+
+                <label>Smoothing radius (px)
+                    <input id="smoothing-radius" type="number" value="5" min="0">
+                </label>
+            </div>
+</div>
+            <button id="export" disabled>Export PNG</button>
+        </aside>
+
+ <main class="preview-area" id="drop-area">
+    <div class="preview-glass">
+        <div class="page-container" id="page-container">
+            <div class="canvas-stage" id="canvas-stage">
+                <canvas id="preview"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div class="preview-controls">
+        <input id="zoom" type="range" min="25" max="150" value="100" step="5">
+        <span id="zoom-value">100%</span>
+         <button id="zoom-fit" type="button" title="Fit page to view">Fit</button>
+    </div>
+</main>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
