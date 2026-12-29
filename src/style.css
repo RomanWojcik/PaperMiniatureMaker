@@ -679,6 +679,7 @@ select:focus-visible {
     }
 
     .preview-controls {
+        position:relative;
         justify-content: flex-start;
     }
 }
