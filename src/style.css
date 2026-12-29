@@ -625,3 +625,56 @@ select:focus-visible {
 }
 
 
+@media (max-width: 700px) {
+    #app {
+        display: flex;
+        flex-direction: column;
+        height: 100dvh;
+        padding: 12px;
+        gap: 12px;
+        overflow: hidden;
+    }
+
+    .preview-area {
+        flex: 1;
+        min-height: 0;
+        width: 100%;
+    }
+
+    .settings {
+        flex: 0 0 auto;
+        width: 100%;
+        min-height: 0;
+        gap: 8px;
+    }
+
+    .settings h2 {
+        display: none;
+    }
+
+    .settings-scroll {
+        display: flex;
+        flex-direction: row;
+        flex: 0 0 auto;
+        width: 100%;
+        overflow-x: auto;
+        overflow-y: hidden;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .settings-scroll > label,
+    #outline-settings {
+        flex: 0 0 140px;
+    }
+
+    #outline-settings {
+        display: flex;
+        flex-direction: row;
+        gap: 12px;
+    }
+
+    #export {
+        flex: 0 0 auto;
+    }
+}
