@@ -677,4 +677,8 @@ select:focus-visible {
     #export {
         flex: 0 0 auto;
     }
+
+    .preview-controls {
+        justify-content: flex-start;
+    }
 }
