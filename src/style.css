@@ -678,8 +678,11 @@ select:focus-visible {
         flex: 0 0 auto;
     }
 
-    .preview-controls {
-        position:relative;
-        justify-content: flex-start;
-    }
+  .preview-controls {
+    position: absolute;
+    left: 16px;
+    right: auto;
+    bottom: 0;
+    justify-content: flex-start;
+}
 }
