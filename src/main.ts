@@ -464,7 +464,8 @@ fileInput.addEventListener('change', () => {
 
 const dropTargets = [
     document.querySelector<HTMLButtonElement>('#choose-image')!,
-    document.querySelector<HTMLDivElement>('#drop-area')!
+    document.querySelector<HTMLDivElement>('#drop-area')!,
+     document.querySelector<HTMLDivElement>('#drag-n-drop')!
 ];
 
 document.addEventListener('dragover', (event: DragEvent) => {
